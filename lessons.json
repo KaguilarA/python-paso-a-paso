@@ -1,0 +1,146 @@
+[
+  {
+    "folder": "leccion1_variables",
+    "source": "example/leccion1_variables/_variables.py",
+    "command": "python example/leccion1_variables/_variables.py",
+    "slug": "variables",
+    "title_es": "Variables y asignación",
+    "title_en": "Variables and assignment"
+  },
+  {
+    "folder": "leccion2_types",
+    "source": "example/leccion2_types/_types.py",
+    "command": "python example/leccion2_types/_types.py",
+    "slug": "types",
+    "title_es": "Tipos y conversiones",
+    "title_en": "Types and conversions"
+  },
+  {
+    "folder": "leccion3_functions",
+    "source": "example/leccion3_functions/_functions.py",
+    "command": "python example/leccion3_functions/_functions.py",
+    "slug": "functions",
+    "title_es": "Funciones y retornos",
+    "title_en": "Functions and return values"
+  },
+  {
+    "folder": "leccion4_control_flow",
+    "source": "example/leccion4_control_flow/_control_flow.py",
+    "command": "python example/leccion4_control_flow/_control_flow.py",
+    "slug": "control_flow",
+    "title_es": "Condiciones y bucles",
+    "title_en": "Conditions and loops"
+  },
+  {
+    "folder": "leccion5_collections",
+    "source": "example/leccion5_collections/_collections.py",
+    "command": "python example/leccion5_collections/_collections.py",
+    "slug": "collections",
+    "title_es": "Colecciones",
+    "title_en": "Collections"
+  },
+  {
+    "folder": "leccion6_strings",
+    "source": "example/leccion6_strings/_strings.py",
+    "command": "python example/leccion6_strings/_strings.py",
+    "slug": "strings",
+    "title_es": "Texto y Unicode",
+    "title_en": "Text and Unicode"
+  },
+  {
+    "folder": "leccion7_references",
+    "source": "example/leccion7_references/_references.py",
+    "command": "python example/leccion7_references/_references.py",
+    "slug": "references",
+    "title_es": "Referencias y mutabilidad",
+    "title_en": "References and mutability"
+  },
+  {
+    "folder": "leccion8_data_models",
+    "source": "example/leccion8_data_models/_data_models.py",
+    "command": "python example/leccion8_data_models/_data_models.py",
+    "slug": "data_models",
+    "title_es": "Modelos con dataclasses",
+    "title_en": "Models with dataclasses"
+  },
+  {
+    "folder": "leccion9_modules",
+    "source": "example/leccion9_modules/_modules.py",
+    "command": "python example/leccion9_modules/_modules.py",
+    "slug": "modules",
+    "title_es": "Módulos e importaciones",
+    "title_en": "Modules and imports"
+  },
+  {
+    "folder": "leccion10_exceptions",
+    "source": "example/leccion10_exceptions/_exceptions.py",
+    "command": "python example/leccion10_exceptions/_exceptions.py",
+    "slug": "exceptions",
+    "title_es": "Errores y excepciones",
+    "title_en": "Errors and exceptions"
+  },
+  {
+    "folder": "leccion11_files",
+    "source": "example/leccion11_files/_files.py",
+    "command": "python example/leccion11_files/_files.py",
+    "slug": "files",
+    "title_es": "Archivos y JSON",
+    "title_en": "Files and JSON"
+  },
+  {
+    "folder": "leccion12_typing",
+    "source": "example/leccion12_typing/_typing.py",
+    "command": "python example/leccion12_typing/_typing.py",
+    "slug": "typing",
+    "title_es": "Anotaciones de tipos",
+    "title_en": "Type annotations"
+  },
+  {
+    "folder": "leccion13_iterators",
+    "source": "example/leccion13_iterators/_iterators.py",
+    "command": "python example/leccion13_iterators/_iterators.py",
+    "slug": "iterators",
+    "title_es": "Iteradores y generadores",
+    "title_en": "Iterators and generators"
+  },
+  {
+    "folder": "leccion14_context_managers",
+    "source": "example/leccion14_context_managers/_context_managers.py",
+    "command": "python example/leccion14_context_managers/_context_managers.py",
+    "slug": "context_managers",
+    "title_es": "Gestión de recursos",
+    "title_en": "Resource management"
+  },
+  {
+    "folder": "leccion15_concurrency",
+    "source": "example/leccion15_concurrency/_concurrency.py",
+    "command": "python example/leccion15_concurrency/_concurrency.py",
+    "slug": "concurrency",
+    "title_es": "Concurrencia con threads",
+    "title_en": "Concurrency with threads"
+  },
+  {
+    "folder": "leccion16_testing",
+    "source": "example/leccion16_testing/_testing.py",
+    "command": "python example/leccion16_testing/_testing.py",
+    "slug": "testing",
+    "title_es": "Pruebas unitarias",
+    "title_en": "Unit tests"
+  },
+  {
+    "folder": "leccion17_areas",
+    "source": "example/leccion17_areas/_areas.py",
+    "command": "python example/leccion17_areas/_areas.py",
+    "slug": "areas",
+    "title_es": "Áreas con menú y validación",
+    "title_en": "Areas with a menu and validation"
+  },
+  {
+    "folder": "leccion18_oop",
+    "source": "example/leccion18_oop/_oop.py",
+    "command": "python example/leccion18_oop/_oop.py",
+    "slug": "oop",
+    "title_es": "OOP y composición",
+    "title_en": "OOP and composition"
+  }
+]
