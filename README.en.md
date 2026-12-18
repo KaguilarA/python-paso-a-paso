@@ -58,3 +58,7 @@ Only the standard library is used. Lesson 17 requests terminal input and validat
 ## Object orientation
 
 [OOP and composition](example/leccion18_oop/_oop.en.md) explains encapsulation, polymorphism, and composition with language-specific examples and limitations.
+
+## Memory and resources
+
+[Garbage collection and memory cleanup](MEMORY.en.md) explains what the runtime does and what you must release explicitly.

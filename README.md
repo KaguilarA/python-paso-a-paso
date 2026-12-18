@@ -58,3 +58,7 @@ Solo usamos la biblioteca estándar. La lección 17 pide datos por terminal y va
 ## Orientación a objetos
 
 [OOP y composición](example/leccion18_oop/_oop.md) explica encapsulación, polimorfismo y composición, con ejemplos y límites propios del lenguaje.
+
+## Memoria y recursos
+
+[Garbage collector y limpieza de memoria](MEMORIA.md) explica qué hace el runtime y qué debes liberar explícitamente.
